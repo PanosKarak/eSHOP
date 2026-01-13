@@ -1,0 +1,184 @@
+.header {
+  height: 64px;
+  background: linear-gradient(90deg, #b91c1c, #ef4444); /* σκούρο κόκκινο -> φωτεινό κόκκινο */
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  color: #ffffff; 
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* Logo area */
+.header_logo {
+  display: flex;
+  align-items: center;
+  margin-right: 24px;
+  cursor: pointer;
+}
+
+.header__logoImage {
+  color: #ffffff;
+}
+
+.header__logoTitle {
+  margin-left: 6px;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+/* Search bar */
+.header__search {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  border-radius: 999px;
+  overflow: hidden;
+  background-color: white; 
+}
+
+.header__searchInput {
+  width: 100%;
+  height: 38px;
+  padding: 0 16px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: black;
+  font-size: 20px;
+}
+
+.header__searchIcon {
+  background: linear-gradient(135deg, #ffffff, #fee2e2);
+  height: 38px;
+  width: 44px;
+  padding: 8px;
+  cursor: pointer;
+  color: #b91c1c;
+}
+
+.searchDropdown {
+  position: absolute;
+  top: 71px;       
+  left: 50%;       
+  transform: translateX(-54%);
+  width: 78%;      
+  max-height: 400px;
+  overflow-y: auto;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+
+.searchDropdownItem {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.searchDropdownItem:hover {
+  background-color: #f2f2f2;
+}
+
+.dropdownImage {
+  width: 300px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.dropdownImage:hover {
+  transform: scale(1.06);
+}
+
+.dropdownInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 10px;
+  flex: 1;
+}
+
+.dropdownTitle {
+  font-weight: 600;
+  font-size: 16px;
+  margin: 0;
+  color: #111;
+}
+
+.dropdownPrice {
+  font-weight: 500;
+  color: black;
+  margin: 0;
+}
+
+.dropdownRating {
+  font-size: 14px;
+  color: #f5a623;
+  margin: 0;
+}
+
+.dropdownInfo button {
+  padding: 4px 8px;
+  border: none;
+  background-color: #b91c1c;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dropdownInfo button:hover {
+  background-color: #991b1b;
+}
+
+/* Navigation */
+.header__nav {
+  display: flex;
+  align-items: center;
+  margin-left: 24px;
+}
+
+.nav__item {
+  display: flex;
+  flex-direction: column;
+  margin: 0 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.nav__item:hover {
+  transform: translateY(-2px);
+}
+
+.nav__itemLineOne {
+  font-size: 15px;
+  color: #fee2e2; /* ανοιχτό ροζ/κόκκινο */
+}
+
+.nav__itemLineTwo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff; /* λευκό */
+}
+
+/* Basket */
+.itemBasket {
+  color: #ffffff; /* λευκό icon */
+}
+
+.nav__basketCount {
+  margin-left: 3px;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #b91c1c; /* κόκκινο badge */
+  border-radius: 50%;
+  padding: 4px 10px;
+  font-size: 15px;
+}

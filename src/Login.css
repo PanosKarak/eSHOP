@@ -1,0 +1,102 @@
+
+.login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* center horizontally */
+  justify-content: flex-start; /* center vertically */
+  min-height: 100vh;       /* γεμίζει όλη την οθόνη */
+  padding: 40px;
+  background-color: #f3f4f6;
+  box-sizing: border-box;
+}
+
+.login_logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.login__logoImage {
+  font-size: 60px !important;
+  color: #b91c1c;
+}
+
+.login__logoTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.login__container {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 400px; /* όριο πλάτους */
+}
+
+.login__container h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #111827;
+}
+
+.login__container form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.login__container input {
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.login__container button {
+  padding: 12px;
+  background-color: #b91c1c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: background-color 0.2s;
+}
+
+.login__container button:hover {
+  background-color: #991b1b;
+}
+
+.login__container p {
+  font-size: 14px;
+  color: #4b5563;
+  text-align: center;
+}
+
+.login__container a {
+  color: #b91c1c;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login__container a:hover {
+  text-decoration: underline;
+}
+
+.login__container hr {
+  width: 100%;
+  margin: 15px 0;
+  border: 0;
+  border-top: 1px solid #e5e7eb;
+}
